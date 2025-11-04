@@ -1,0 +1,19 @@
+# Blog2Markdown Multi-Agent System
+# Python Dependencies
+
+# HTTP requests and web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# HTML parsing (used by beautifulsoup4)
+lxml>=4.9.0
+
+# Translation
+translators>=5.8.0
+
+# Additional utilities
+python-dotenv>=1.0.0
+
+# Optional: For better HTML parsing
+html5lib>=1.1
+
